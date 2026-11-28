@@ -1,0 +1,36 @@
+name: Deploy to Vercel
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vercel-production
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    uses: ./.github/workflows/code-quality.yml
+
+  deploy:
+    name: Trigger production deploy
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+
+    steps:
+      - name: Call Vercel Deploy Hook
+        env:
+          HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [[ -z "$HOOK_URL" ]]; then
+            echo '::error::Set the VERCEL_DEPLOY_HOOK_URL repository secret.'
+            exit 1
+          fi
+
+          curl --fail --silent --show-error --output /dev/null \
+            --max-time 30 --proto '=https' --request POST -- "$HOOK_URL"
