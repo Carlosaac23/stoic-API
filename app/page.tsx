@@ -1,10 +1,10 @@
 'use client';
 
-import CodeBlock from '@/components/CodeBlock';
-import FetchQuote from '@/components/FetchQuote';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import InfoDiv from '@/components/InfoDiv';
+import CodeBlock from '@/components/code-block';
+import FetchQuote from '@/components/fetch-quote';
+import Footer from '@/components/footer';
+import Header from '@/components/header';
+import InfoDiv from '@/components/info-div';
 
 export default function Home() {
   return (
@@ -50,7 +50,10 @@ export default function Home() {
         </p>
       </section>
 
-      <InfoDiv text='Rate limited to 10 requests per minute per IP.' />
+      <InfoDiv
+        className='mt-16'
+        text='Rate limited to 10 requests per minute per IP.'
+      />
 
       <div className='md:fixed md:right-0 md:bottom-0 md:left-0'>
         <Footer />

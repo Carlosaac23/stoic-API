@@ -1,4 +1,10 @@
-# Stoic API
+<!-- markdownlint-disable MD033 MD041 -->
+<p align="center">
+  <img src="./public/images/stoic-api-logo.svg" alt="Stoic API Logo" width="150">
+</p>
+
+<h1 align="center">Stoic API</h1>
+<!-- markdownlint-enable MD033 MD041 -->
 
 Stoic API is a simple and lightweight API that provides quotes from different Stoic philosophers such as Marcus Aurelius, Seneca, Epictetus and Zeno.  
 It is built with **Next.js (App Router)** and deployed on **Vercel**.
