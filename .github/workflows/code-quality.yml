@@ -22,13 +22,14 @@ jobs:
         with:
           node-version: '26'
 
-      - uses: pnpm/action-setup@v6
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile --ignore-scripts
 
-      - name: Run Oxlint
-        run: pnpm lint
+      - name: Lint
+        run: pnpm run lint
 
-      - name: Check formatting with Oxfmt
-        run: pnpm fmt:check
+      - name: Check formatting
+        run: pnpm run fmt:check
