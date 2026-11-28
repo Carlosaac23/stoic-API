@@ -50,7 +50,10 @@ export default function Home() {
         </p>
       </section>
 
-      <InfoDiv text='Rate limited to 10 requests per minute per IP.' />
+      <InfoDiv
+        className='mt-16'
+        text='Rate limited to 10 requests per minute per IP.'
+      />
 
       <div className='md:fixed md:right-0 md:bottom-0 md:left-0'>
         <Footer />

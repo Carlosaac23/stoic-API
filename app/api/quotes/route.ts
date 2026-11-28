@@ -54,9 +54,11 @@ export async function GET(request: Request) {
     return NextResponse.json(limitedQuotes);
   } catch (error) {
     if (error instanceof RateLimiterRes) {
+      const retryAfter = Math.ceil(error.msBeforeNext / 1000);
+
       return NextResponse.json(
         { message: 'Too many requests.' },
-        { status: 429 }
+        { status: 429, headers: { 'Retry-After': String(retryAfter) } }
       );
     }
     return NextResponse.json({ message: 'Server error' }, { status: 500 });
