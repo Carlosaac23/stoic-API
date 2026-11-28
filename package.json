@@ -11,7 +11,7 @@
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "scrape": "pnpx tsx ./lib/scrapeQuotes.ts",
+    "scrape": "pnpx tsx ./lib/scrape-quotes.ts",
     "postinstall": "prisma generate && prisma migrate deploy"
   },
   "dependencies": {
