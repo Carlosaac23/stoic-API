@@ -11,7 +11,7 @@
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "scrape": "pnpx tsx ./lib/scrape-quotes.ts",
+    "scrape": "pnpm dlx tsx ./lib/scrape-quotes.ts",
     "postinstall": "prisma generate && prisma migrate deploy"
   },
   "dependencies": {
@@ -23,6 +23,7 @@
     "lucide-react": "^1.81.0",
     "next": "^16.4.6",
     "pg": "^8.23.1",
+    "puppeteer": "^25.19.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "rate-limiter-flexible": "^11.6.1",
