@@ -1,10 +1,10 @@
 'use client';
 
-import CodeBlock from '@/components/CodeBlock';
-import FetchQuote from '@/components/FetchQuote';
-import Footer from '@/components/Footer';
-import Header from '@/components/Header';
-import InfoDiv from '@/components/InfoDiv';
+import CodeBlock from '@/components/code-block';
+import FetchQuote from '@/components/fetch-quote';
+import Footer from '@/components/footer';
+import Header from '@/components/header';
+import InfoDiv from '@/components/info-div';
 
 export default function Home() {
   return (

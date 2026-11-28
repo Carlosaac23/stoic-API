@@ -1,4 +1,4 @@
-import { useQuotes } from '@/hooks/useQuotes';
+import { useQuotes } from '@/hooks/use-quotes';
 
 export default function FetchQuote() {
   const { quote, fetchQuote } = useQuotes();

@@ -3,9 +3,9 @@ import { RateLimiterRes } from 'rate-limiter-flexible';
 
 import type { Quote } from '@/types';
 
-import { getUserIP } from '@/lib/getUserIP';
+import { getUserIP } from '@/lib/get-user-ip';
 import { prisma } from '@/lib/prisma';
-import { consumeRateLimiter } from '@/lib/rateLimiter';
+import { consumeRateLimiter } from '@/lib/rate-limiter';
 
 export async function GET(request: Request) {
   try {
