@@ -37,7 +37,7 @@
     "@types/react-dom": "^19.3.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "prisma": "^8.0.0-rc.36",
+    "prisma": "^7.10.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
